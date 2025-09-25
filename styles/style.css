@@ -1,0 +1,47 @@
+h1{
+    color: purple;
+}
+title{
+    color: rgb(227, 16, 140);
+}
+/* Estilos para el contenedor principal del mini-menú */
+.menu {
+  position: fixed; /* Mantiene el menú en su lugar mientras el usuario se desplaza */
+  right: 20px;     /* Distancia desde el borde derecho de la ventana */
+  top: 50%;        /* Posiciona el menú verticalmente en el centro */
+  transform: translateY(-50%); /* Ajusta el centro del menú para que coincida con la mitad de la ventana */
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;   /* Asegura que el menú esté por encima de otros elementos */
+}
+
+/* Estilos para la lista dentro del menú */
+.menu ul {
+  list-style-type: none; /* Elimina las viñetas de la lista */
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilos para cada elemento de la lista */
+.menu li {
+  margin: 5px 0;
+}
+
+/* Estilos para los enlaces */
+.menu a {
+  text-decoration: none; /* Elimina el subrayado de los enlaces */
+  color: #333;
+  font-family: Arial, sans-serif;
+  display: block;
+  padding: 5px 10px;
+  border-radius: 3px;
+  transition: background-color 0.3s; /* Suaviza el cambio de color al pasar el cursor */
+}
+
+/* Efecto al pasar el cursor sobre los enlaces */
+.menu a:hover {
+  background-color: #ddd;
+}
