@@ -45,3 +45,31 @@ title{
 .menu a:hover {
   background-color: #ddd;
 }
+#tituloprinci {
+  color: blue;
+  font-size: 2em;
+}
+#sobreNosotros{
+  color: green;
+  font-weight: bold;
+  text-decoration: underline;
+}
+#conejito{
+  width: 200px; /* Ancho */
+  height: auto; /* Altura automática para no deformar */
+  border: 2px solid red; /* Borde rojo sólido de 2px */
+  margin-bottom: 15px; /* Espacio debajo de la imagen */
+  object-fit: cover; /* La imagen cubrirá el contenedor */
+  filter: grayscale(50%); /* 50% de escala de grises */
+}
+#correo{
+    color: green;
+  font-weight: bold;
+  text-decoration: underline;
+
+}
+#fecha{
+  color: green;
+  font-weight: bold;
+  text-decoration: underline;
+}
